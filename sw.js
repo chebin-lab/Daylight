@@ -1,6 +1,6 @@
 ﻿const prefix='daylight:'+self.registration.scope+':'
-const cacheName=prefix+'v2'
-const assets=['./','./index.html','./styles.css','./app.js','./landscape.js','./manifest.json','./icon-192.png','./icon-512.png']
+const cacheName=prefix+'v3'
+const assets=['./','./index.html','./styles.css?v=3','./app.js','./landscape.js','./manifest.json','./icon-192.png','./icon-512.png']
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(cacheName).then(cache=>cache.addAll(assets)).then(()=>self.skipWaiting()))
 })
