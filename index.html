@@ -1,0 +1,35 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf9f5">
+<title>Daylight · Daily planner</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+<script defer src="landscape.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 40 32" aria-hidden="true"><path fill="currentColor" d="M8 24a12 12 0 0124 0"/><path d="M2 24h36M9 30h22M20 2v5M5 9l4 4M35 9l-4 4M1 17l4 1M39 17l-4 1M12 4l2 4M28 4l-2 4"/></svg>Daylight</div>
+<button id="theme" aria-label="Toggle dark mode"></button>
+<button id="settings" aria-label="Appearance"></button></header>
+<main>
+<section class="hero"><canvas aria-hidden="true"></canvas><div><h1></h1><button id="date"></button></div></section>
+<nav aria-label="Week"><button id="prev" aria-label="Previous week"></button><div id="week"></div><button id="next" aria-label="Next week"></button></nav>
+<p id="error" role="alert"></p>
+<div class="columns">
+<section><div class="heading"><h2>My day</h2><button class="primary" id="add">Add task</button></div>
+<ul></ul><button id="clear" hidden>Clear example tasks</button></section>
+<section class="paper"><h2>Notes</h2><textarea aria-label="Daily notes" placeholder="What's on your mind?"></textarea></section>
+</div></main>
+<dialog id="editor"><form><h2>New task</h2>
+<label>Task<input id="task" required placeholder="What would you like to do?" autofocus></label>
+<label>Time (optional)<input type="time" id="time"></label>
+<footer><button type="button" id="remove">Delete</button><button type="button" class="close">Cancel</button><button class="primary">Save</button></footer></form></dialog>
+<dialog id="preferences"><h2>Accent color</h2><div id="colors"></div><button class="primary close">Done</button></dialog>
+</body></html>
+
